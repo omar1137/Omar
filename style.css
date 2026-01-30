@@ -1,0 +1,136 @@
+body {
+  background-color: #f1f3f6;
+}
+
+/* ===== Card ===== */
+.card-box {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  margin-bottom: 15px;
+}
+
+/* ===== Dashboard Header ===== */
+.dashboard-header {
+  background: linear-gradient(135deg, #6a7be7, #7b4fa3);
+  color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  font-size: 28px;
+  font-weight: 600;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+/* ===== Reload Bar ===== */
+.reload-bar {
+  background: #fff;
+  padding: 15px 20px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.reload-info {
+  display: flex;
+  gap: 20px;
+}
+
+.reload-info b {
+  color: #28a745;
+}
+
+.reload-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.reload-actions .btn {
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  color: #fff;
+}
+
+.btn.pause {
+  background: #f39c12;
+}
+
+.btn.reload {
+  background: #3498db;
+}
+
+.reload-actions select {
+  border-radius: 8px;
+  padding: 7px 10px;
+}
+
+/* ===== Chart ===== */
+.chart-wrapper canvas {
+  width: 460px !important;
+  height: 460px !important;
+  margin: auto;
+  display: block;
+}
+
+/* ===== IoT Devices ===== */
+.iot-list .list-group-item {
+  background-color: #f2f4f7;
+  border: 1px solid #e0e3e7;
+  padding: 20px;
+  margin-bottom: 10px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ===== Logs & Blocked IPs ===== */
+#logs .list-group-item,
+#blockedList .list-group-item {
+  background-color: #f2f4f7;
+  border: 1px solid #e0e3e7;
+  margin-bottom: 8px;
+}
+
+/* ===== Alerts ===== */
+.alerts-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.custom-alert {
+  padding: 18px;
+  border-radius: 10px;
+  background-color: #f8f9fa;
+  border-left: 6px solid;
+}
+
+/* Severity Colors */
+.alert-high {
+  border-color: #dc3545;
+  background-color: #fde2e4;
+}
+
+.alert-medium {
+  border-color: #fd7e14;
+  background-color: #fff3cd;
+}
+
+.alert-low {
+  border-color: #28a745;
+  background-color: #e6f4ea;
+}
+
+.custom-alert b {
+  display: inline-block;
+  width: 90px;
+}
+
